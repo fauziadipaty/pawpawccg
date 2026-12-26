@@ -5,9 +5,9 @@ window.CONFIG = {
   // --- DOWNLOAD ---
   // Nanti ganti jadi: "downloads/jumping-simulator.apk"
   linkDownload: "downloads/jumping-simulator.apk",
-  versi: "1.4.0",
+  versi: "1.4.1",
   tanggalRilis: "26 Desember 2026",
-  ukuran: "12,7 MB",
+  ukuran: "19,1 MB",
 
   // Catatan update, yang terbaru taruh paling atas
   pembaruan: [
